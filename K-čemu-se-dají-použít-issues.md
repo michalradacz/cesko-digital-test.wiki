@@ -10,6 +10,13 @@ Issues se překládají jako problémy, ale časem se z nich staly spíš úkoly
     - Issue může být v rámci milníku, repository má [Přehled milníků](https://github.com/michalradacz/cesko-digital-test/milestones) které se dá rychle vyvolat URL <code>repo/milestones</code> a je to taková kategorizace úkolů podle projektu, nebo třeba podle release, apod.
     - Issue může být svázaný s konkrétním pull-requestem
     - Issue má vlastní vlákno komentářů
-    - Issue má jeden či více tagů, tagy můžete použít libovolně, nejen na třídění dle typu úkolu. Narozdíl od jediného milníku může být více tagů. Repository má [přehled tagů](https://github.com/michalradacz/cesko-digital-test/tags)
+    - Issue má jeden či více tagů (Labels), tagy můžete použít libovolně, nejen na třídění dle typu úkolu. Narozdíl od jediného milníku může být více tagů. Repository má [přehled tagů](https://github.com/michalradacz/cesko-digital-test/labels) přístupný přes <code>repo/labels</code> - pozor neplést si s <code>repo/tags</code> což jsou tagy k releases.
 - Issue je buď otevřený (Open), nebo uzavřený (Close), kdy uzavřené se počítají jako vyřešené či splněné, zkrátka neaktivní. Uzavřít jej může kdokoliv s oprávněním, ve vyšších verzích GitLabu lze nastavit specifické oprávnění pro tuhle funkci, GitHub bohužel tohle nemá.
 - Issue se může skládat z dalších Issues a tedy je úkol vázán na podúkoly, jako v [tomto úkolu](https://github.com/michalradacz/cesko-digital-test/issues/2) kdy dokonce nástroj sleduje splnění podúkolů a jejich průběh, to je užitečné.
+- Opravdu dobrý GIT pomáhá s tvorbou Issues a s úpravou jejich obsahu různým kontextovým našeptáváním.
+
+👉 Co si ukážeme
+
+1. Jak se vytváří issue, jak je to s milníky a jak issue vypadá
+2. Jak se v rámci issue dělají podúkoly a k čemu je to dobré
+3. Co vše vám nástroj umí našeptávat v MarkDown editoru issue
